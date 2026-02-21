@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653928007044",
+    "project_id": "talaash-34e19",
+    "storage_bucket": "talaash-34e19.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653928007044:android:64070ca3bb7cc0942189d1",
+        "android_client_info": {
+          "package_name": "com.example.talaash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEU3xu0Bj8wMDuZ6up-_TL-nsikAPpMWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
